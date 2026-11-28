@@ -19,3 +19,5 @@ mods/**/gpui-kit.d.ts
 mods/**/jsconfig.json
 native/**/gpui-kit.d.ts
 native/**/jsconfig.json
+graphify-out/
+.claude/settings.local.json
